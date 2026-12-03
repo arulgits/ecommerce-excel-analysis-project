@@ -34,11 +34,11 @@ Synthetic practice dataset of 150 orders placed between 7 January 2024 and 28 De
 | Trailing space in `order_status` (`Cancelled `) | 21 rows | Find & Replace: `Cancelled ` → `Cancelled` | A PivotTable treats the two spellings as separate statuses. |
 | Trailing spaces in `category` (`Electronics `, `Fashion `) | 27 rows (15 Electronics, 12 Fashion) | Find & Replace in column J: `Electronics ` → `Electronics`, `Fashion ` → `Fashion` | Prevented the same category from appearing as separate groups in PivotTables. |
 | "Unkown" spelling | 15 cells in `shipping_city`, 15 in `shipping_state`, 12 in `category` (raw-file counts) | Find & Replace: `Unkown` → `Unknown` in columns F, G and J | Corrected inconsistent spelling in location and category labels. |
-| Blank `discount_rate` | 1 row: order 76 (Sunscreen SPF 50) | Typed `0` into the blank cell. | The true discount was unknown, and the order was Cancelled. |
+| Blank `discount_rate` | 1 row: order 76 (Sunscreen SPF 50) | Typed `0` into the blank cell | The true discount was unknown, and the order was Cancelled. |
 | Invalid `discount_rate` of 1.2 | 3 rows: orders 47, 94 and 141 (all Delivered) | Find & Replace: `1.2` → `0`, with Match entire cell contents. | A 120% discount is impossible, and the intended value was unknown. |
 | Suspected duplicate row on order 4 | 1 row removed; table reduced from 451 to 450 rows | Deleted the second identical Noise Cancelling Headphones row (Delete → Table Rows). | The other 149 orders have exactly 3 lines each. Removing the row reduced gross sales by ₹11,998 and units by 2. |
-| Zero quantity on order 77 | 1 row | Left unchanged. | The true quantity is unknown, and the row adds zero net sales and zero units. |
-| Wireless Mouse under two product IDs (1001 and 1035) | 25 sales rows; 2 product records | Left unchanged; analysis by `product_name` combines both IDs. | Both IDs have identical attributes in `products.csv`, so they are treated as the same product for analysis. This gives 35 distinct products from 36 IDs. |
+| Zero quantity on order 77 | 1 row | Left unchanged | The true quantity is unknown, and the row adds zero net sales and zero units. |
+| Wireless Mouse under two product IDs (1001 and 1035) | 25 sales rows; 2 product records | Left unchanged; analysis by `product_name` combines both IDs | Both IDs have identical attributes in `products.csv`, so they are treated as the same product for analysis. This gives 35 distinct products from 36 IDs. |
 | Travel Pillow (ID 1034) missing category | 12 sales rows; 1 product record | Kept as `Unknown`. | The category is NULL in `products.csv` and cannot be recovered from the available data. |
 | Trailing space in `payment_method` (`UPI `) | 60 rows in the raw file | Find & Replace in column E: `UPI ` → `UPI` | Prevented UPI from appearing as two separate payment methods. |
 
@@ -145,6 +145,7 @@ Earlier cleaning, done before this log was kept, covered inconsistent capitalisa
 - `products.csv`: Source product data, including product details and cost prices.
 - `images_dashboard.png`: Screenshot of the Excel sales dashboard.
 - `.gitignore`: Excludes temporary Excel files, backup workbooks and the customer contact file.
+- `.gitattributes`: Git settings file.
 
 ### How to Use the Workbook
 
