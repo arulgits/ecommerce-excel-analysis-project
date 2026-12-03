@@ -1,0 +1,151 @@
+order_id,customer_id,order_date,order_status,payment_method,shipping_city,shipping_state
+1,6,01-02-2024,Delivered,UPI,Bengaluru,Karnataka
+2,11,01-03-2024,Delivered,UPI,New Delhi,Delhi
+3,16,30-03-2024,Delivered,UPI,Kolkata,West Bengal
+4,21,28-04-2024,Delivered,UPI,Chennai,Tamil Nadu
+5,26,27-05-2024,Processing,Cash on delivery,Pune,Maharashtra
+6,31,25-06-2024,Delivered,UPI,Ahmedabad,Gujarat
+7,2,24-07-2024,shipped,UPI ,Hyderabad,Telangana
+8,7,22-08-2024,Delivered,UPI,Mumbai,Maharashtra
+9,12,20-09-2024,Delivered,UPI,Bengaluru,Karnataka
+10,17,19-10-2024,Processing,Cash on delivery,New Delhi,Delhi
+11,22,17-11-2024,Delivered,Credit Card,Kolkata,West Bengal
+12,27,16-12-2024,Delivered,UPI,Chennai,Tamil Nadu
+13,32,14-01-2025,Returned,UPI,Pune,Maharashtra
+14,3,12-02-2025,shipped,UPI ,Ahmedabad,Gujarat
+15,8,13-03-2025,Processing,Cash on delivery,Hyderabad,Telangana
+16,13,11-04-2025,Delivered,UPI,Mumbai,Maharashtra
+17,18,10-05-2025,Delivered,UPI,Bengaluru,Karnataka
+18,23,08-06-2025,Delivered,UPI,New Delhi,Delhi
+19,28,07-07-2025,cancelled ,UPI,Kolkata,West Bengal
+20,33,05-08-2025,Processing,Cash on delivery,Chennai,Tamil Nadu
+21,4,03-09-2025,shipped,UPI ,Pune,Maharashtra
+22,9,02-10-2025,Delivered,Credit Card,Ahmedabad,Gujarat
+23,14,31-10-2025,Cancelled,UPI,Hyderabad,Telangana
+24,19,29-11-2025,Delivered,UPI,Mumbai,Maharashtra
+25,24,28-12-2025,Processing,Cash on delivery,Bengaluru,Karnataka
+26,29,27-01-2024,Returned,UPI,New Delhi,Delhi
+27,34,25-02-2024,Delivered,UPI,Kolkata,West Bengal
+28,5,25-03-2024,shipped,UPI ,Chennai,Tamil Nadu
+C,10,23-04-2024,Delivered,UPI,NULL,NULL
+30,15,22-05-2024,Processing,Cash on delivery,Ahmedabad,Gujarat
+31,20,20-06-2024,Delivered,UPI,Hyderabad,Telangana
+32,25,19-07-2024,Delivered,UPI,Mumbai,Maharashtra
+33,30,17-08-2024,Delivered,Credit Card,Bengaluru,Karnataka
+34,1,15-09-2024,Delivered,UPI,New Delhi,Delhi
+35,6,14-10-2024,shipped,UPI ,Kolkata,West Bengal
+36,11,12-11-2024,Delivered,UPI,Chennai,Tamil Nadu
+37,16,11-12-2024,Delivered,UPI,Pune,Maharashtra
+38,21,09-01-2025,cancelled ,UPI,Ahmedabad,Gujarat
+39,26,07-02-2025,Returned,UPI,Hyderabad,Telangana
+40,31,08-03-2025,Processing,Cash on delivery,Mumbai,Maharashtra
+41,2,06-04-2025,Delivered,UPI,Bengaluru,Karnataka
+42,7,05-05-2025,shipped,UPI ,New Delhi,Delhi
+43,12,03-06-2025,Delivered,UPI,Kolkata,West Bengal
+44,17,02-07-2025,Delivered,Credit Card,Chennai,Tamil Nadu
+45,22,31-07-2025,Processing,Cash on delivery,Pune,Maharashtra
+46,27,29-08-2025,Cancelled,UPI,Ahmedabad,Gujarat
+47,32,27-09-2025,Delivered,UPI,Hyderabad,Telangana
+48,3,26-10-2025,Delivered,UPI,Mumbai,Maharashtra
+49,8,24-11-2025,shipped,UPI ,Bengaluru,Karnataka
+50,13,23-12-2025,Processing,Cash on delivery,New Delhi,Delhi
+51,18,22-01-2024,Delivered,UPI,Kolkata,West Bengal
+52,23,20-02-2024,Returned,UPI,Chennai,Tamil Nadu
+53,28,20-03-2024,Delivered,UPI,Pune,Maharashtra
+54,33,18-04-2024,Delivered,UPI,Ahmedabad,Gujarat
+55,4,17-05-2024,Processing,Credit Card,Hyderabad,Telangana
+56,9,15-06-2024,shipped,UPI ,Mumbai,Maharashtra
+57,14,14-07-2024,cancelled ,UPI,Bengaluru,Karnataka
+58,19,12-08-2024,Delivered,UPI,NULL,NULL
+59,24,10-09-2024,Delivered,UPI,Kolkata,West Bengal
+60,29,09-10-2024,Processing,Cash on delivery,Chennai,Tamil Nadu
+61,34,07-11-2024,Delivered,UPI,Pune,Maharashtra
+62,5,06-12-2024,Delivered,UPI,Ahmedabad,Gujarat
+63,10,04-01-2025,shipped,UPI ,Hyderabad,Telangana
+64,15,02-02-2025,Delivered,UPI,Mumbai,Maharashtra
+65,20,03-03-2025,Returned,Cash on delivery,Bengaluru,Karnataka
+66,25,01-04-2025,Delivered,Credit Card,New Delhi,Delhi
+67,30,30-04-2025,Delivered,UPI,Kolkata,West Bengal
+68,1,29-05-2025,Delivered,UPI,Chennai,Tamil Nadu
+69,6,27-06-2025,Cancelled,UPI,Pune,Maharashtra
+70,11,26-07-2025,shipped,UPI ,Ahmedabad,Gujarat
+71,16,24-08-2025,Delivered,UPI,Hyderabad,Telangana
+72,21,22-09-2025,Delivered,UPI,Mumbai,Maharashtra
+73,26,21-10-2025,Delivered,UPI,Bengaluru,Karnataka
+74,31,19-11-2025,Delivered,UPI,New Delhi,Delhi
+75,2,18-12-2025,Processing,Cash on delivery,Kolkata,West Bengal
+76,7,17-01-2024,cancelled ,UPI,Chennai,Tamil Nadu
+77,12,15-02-2024,shipped,Credit Card,Pune,Maharashtra
+78,17,15-03-2024,Returned,UPI,Ahmedabad,Gujarat
+79,22,13-04-2024,Delivered,UPI,Hyderabad,Telangana
+80,27,12-05-2024,Processing,Cash on delivery,Mumbai,Maharashtra
+81,32,10-06-2024,Delivered,UPI,Bengaluru,Karnataka
+82,3,09-07-2024,Delivered,UPI,New Delhi,Delhi
+83,8,07-08-2024,Delivered,UPI,Kolkata,West Bengal
+84,13,05-09-2024,shipped,UPI ,Chennai,Tamil Nadu
+85,18,04-10-2024,Processing,Cash on delivery,Pune,Maharashtra
+86,23,02-11-2024,Delivered,UPI,Ahmedabad,Gujarat
+87,28,01-12-2024,Delivered,UPI,NULL,NULL
+88,33,30-12-2024,Delivered,Credit Card,Mumbai,Maharashtra
+89,4,28-01-2025,Delivered,UPI,Bengaluru,Karnataka
+90,9,26-02-2025,Processing,Cash on delivery,New Delhi,Delhi
+91,14,27-03-2025,Returned,UPI ,Kolkata,West Bengal
+92,19,25-04-2025,Cancelled,UPI,Chennai,Tamil Nadu
+93,24,24-05-2025,Delivered,UPI,Pune,Maharashtra
+94,29,22-06-2025,Delivered,UPI,Ahmedabad,Gujarat
+95,34,21-07-2025,cancelled ,Cash on delivery,Hyderabad,Telangana
+96,5,19-08-2025,Delivered,UPI,Mumbai,Maharashtra
+97,10,17-09-2025,Delivered,UPI,Bengaluru,Karnataka
+98,15,16-10-2025,shipped,UPI ,New Delhi,Delhi
+99,20,14-11-2025,Delivered,Credit Card,Kolkata,West Bengal
+100,25,13-12-2025,Processing,Cash on delivery,Chennai,Tamil Nadu
+101,30,12-01-2024,Delivered,UPI,Pune,Maharashtra
+102,1,10-02-2024,Delivered,UPI,Ahmedabad,Gujarat
+103,6,10-03-2024,Delivered,UPI,Hyderabad,Telangana
+104,11,08-04-2024,Returned,UPI,Mumbai,Maharashtra
+105,16,07-05-2024,shipped,UPI ,Bengaluru,Karnataka
+106,21,05-06-2024,Delivered,UPI,New Delhi,Delhi
+107,26,04-07-2024,Delivered,UPI,Kolkata,West Bengal
+108,31,02-08-2024,Delivered,UPI,Chennai,Tamil Nadu
+109,2,31-08-2024,Delivered,UPI,Pune,Maharashtra
+110,7,29-09-2024,Processing,Credit Card,Ahmedabad,Gujarat
+111,12,28-10-2024,Delivered,UPI,Hyderabad,Telangana
+112,17,26-11-2024,shipped,UPI ,Mumbai,Maharashtra
+113,22,25-12-2024,Delivered,UPI,Bengaluru,Karnataka
+114,27,23-01-2025,cancelled ,UPI,New Delhi,Delhi
+115,32,21-02-2025,Cancelled,Cash on delivery,Kolkata,West Bengal
+116,3,22-03-2025,Delivered,UPI,NULL,NULL
+117,8,20-04-2025,Returned,UPI,Pune,Maharashtra
+118,13,19-05-2025,Delivered,UPI,Ahmedabad,Gujarat
+119,18,17-06-2025,shipped,UPI ,Hyderabad,Telangana
+120,23,16-07-2025,Processing,Cash on delivery,Mumbai,Maharashtra
+121,28,14-08-2025,Delivered,Credit Card,Bengaluru,Karnataka
+122,33,12-09-2025,Delivered,UPI,New Delhi,Delhi
+123,4,11-10-2025,Delivered,UPI,Kolkata,West Bengal
+124,9,09-11-2025,Delivered,UPI,Chennai,Tamil Nadu
+125,14,08-12-2025,Processing,Cash on delivery,Pune,Maharashtra
+126,19,07-01-2024,shipped,UPI ,Ahmedabad,Gujarat
+127,24,05-02-2024,Delivered,UPI,Hyderabad,Telangana
+128,29,05-03-2024,Delivered,UPI,Mumbai,Maharashtra
+129,34,03-04-2024,Delivered,UPI,Bengaluru,Karnataka
+130,5,02-05-2024,Returned,Cash on delivery,New Delhi,Delhi
+131,10,31-05-2024,Delivered,UPI,Kolkata,West Bengal
+132,15,29-06-2024,Delivered,Credit Card,Chennai,Tamil Nadu
+133,20,28-07-2024,cancelled ,UPI ,Pune,Maharashtra
+134,25,26-08-2024,Delivered,UPI,Ahmedabad,Gujarat
+135,30,24-09-2024,Processing,Cash on delivery,Hyderabad,Telangana
+136,1,23-10-2024,Delivered,UPI,Mumbai,Maharashtra
+137,6,21-11-2024,Delivered,UPI,Bengaluru,Karnataka
+138,11,20-12-2024,Cancelled,UPI,New Delhi,Delhi
+139,16,18-01-2025,Delivered,UPI,Kolkata,West Bengal
+140,21,16-02-2025,shipped,UPI ,Chennai,Tamil Nadu
+141,26,17-03-2025,Delivered,UPI,Pune,Maharashtra
+142,31,15-04-2025,Delivered,UPI,Ahmedabad,Gujarat
+143,2,14-05-2025,Returned,Credit Card,Hyderabad,Telangana
+144,7,12-06-2025,Delivered,UPI,Mumbai,Maharashtra
+145,12,11-07-2025,Processing,Cash on delivery,NULL,NULL
+146,17,09-08-2025,Delivered,UPI,New Delhi,Delhi
+147,22,07-09-2025,shipped,UPI ,Kolkata,West Bengal
+148,27,06-10-2025,Delivered,UPI,Chennai,Tamil Nadu
+149,32,04-11-2025,Delivered,UPI,Pune,Maharashtra
+150,3,03-12-2025,Processing,Cash on delivery,Ahmedabad,Gujarat
