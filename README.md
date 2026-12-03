@@ -108,7 +108,7 @@ Earlier cleaning, done before this log was kept, covered inconsistent capitalisa
 
 - **Different revenue and AOV definitions:** Gross Sales, Total Order Value and Realised Net Sales measure different things. The workbook also contains Gross Average Order Value and Realised Average Order Value, which use different sales amounts and order populations. Comparing these figures without considering their definitions can lead to incorrect conclusions.
 
-- **Slicer and reporting limitations:** The written findings remain fixed when dashboard slicers change. KPI cards update through the PivotTable, but rates can become approximate under the Category slicer because fractional `order_count` values are distributed across categories. This was observed when the Fashion filter produced 16.33333333 total orders.
+- **Slicer and reporting limitations:** The written findings remain fixed when dashboard slicers change. KPI cards update through the PivotTable, but rates can become approximate under the Category slicer because fractional `order_count` values are distributed across categories. This was observed when the Fashion filter produced 16.33 total orders.
 
 - **Power Query refresh restriction:** The workbook's query loads the original `sales_data.csv`, while manual cleaning was performed after loading. Refreshing the query would reload the raw data and could undo the manual changes, affecting the analysis. The workbook should not be refreshed.
 
